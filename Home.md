@@ -45,3 +45,37 @@ server {
               proxy_pass http://127.0.0.1:3000;
      }
 }
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_13_56_34.png)
+
+
+
+## Selanjutnya keluar dari directory dumbways
+
+## setelah itu masuk ke dalam file nginx.conf.
+
+### cd ..
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_13_57_54.png)
+
+### sudo nano nginx.conf
+
+## Selanjutnya pergi ke-bagian include, setelah itu masukan lokasi dari directory yang bersi konfigutasi yang sudah kalian buat tadi.
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_13_58_28.png)
+
+## kemudian pastikan untuk melakukan pengecekan konfigurasi dengan menjalankan perintah :
+
+### sudo nginx -t
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_13_58_50.png)
+
+## Jika sudah sekarang kita tinggal melakukan restart/reload Nginx kita.
+
+### sudo systemctl restart nginx
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_13_59_22.png)
+
+## Sekarang kita akan membuat sebuah virtual host. Untuk membuat virtual host di Windows 10 kita harus masuk Ke File Explorer, setelah itu masuk ke dalam file localdisk:C/windows/system32/drivers/etc/hosts.
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(141).png)
