@@ -69,3 +69,5 @@ server {
 # Sekarang kita coba akses web browser kita lagi setelah itu akses nama domain kalian.
 
 ![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(148).png)
+
+## Jika aplikasi kalian masih bisa di akses berarti konfigurasi Load Balance kalian berhasil dan tidak ada error
