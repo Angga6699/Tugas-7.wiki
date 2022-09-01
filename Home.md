@@ -78,4 +78,16 @@ server {
 
 ## Sekarang kita akan membuat sebuah virtual host. Untuk membuat virtual host di Windows 10 kita harus masuk Ke File Explorer, setelah itu masuk ke dalam file localdisk:C/windows/system32/drivers/etc/hosts.
 
+### Setelah itu masukkan IP server kita selanjutnya masukkan nama domain yang kalian inginkan.
+
 ![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(141).png)
+
+## Jika sudah sekarang coba buka web browser kalian setelah itu coba akses nama domain kalian
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(143).png)
+
+### Sekarang kita coba untuk menjalankan aplikasi wayshub
+### Untuk menjalankan aplikasi wayshub
+### kalian dapat mengikuti langkah-langkah berikut ini.
+
+### git clone https://github.com/dumbwaysdev/wayshub-frontend
