@@ -86,8 +86,24 @@ server {
 
 ![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(143).png)
 
-### Sekarang kita coba untuk menjalankan aplikasi wayshub
-### Untuk menjalankan aplikasi wayshub
-### kalian dapat mengikuti langkah-langkah berikut ini.
+## Sekarang kita coba untuk menjalankan aplikasi wayshub
+## Untuk menjalankan aplikasi wayshub
+## kalian dapat mengikuti langkah-langkah berikut ini.
 
 ### git clone https://github.com/dumbwaysdev/wayshub-frontend
+
+### npm install
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_14_04_19.png)
+
+### npm start
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_14_04_36.png)
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_14_04_59.png)
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/VirtualBox_Klon%20Angga_01_09_2022_14_05_12.png)
+
+# Sekarang bisa kita lihat bahwa aplikasi kita sudah berjalan, dan dapat di akses oleh domain virtual yang kita buat.
+
+![](https://github.com/Angga6699/Tugas-7/blob/main/Screenshot%20(146).png)
